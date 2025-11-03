@@ -1,0 +1,15 @@
+/home/duress/projects/learning_csharp/bin/Debug/net9.0/learning_csharp
+/home/duress/projects/learning_csharp/bin/Debug/net9.0/learning_csharp.deps.json
+/home/duress/projects/learning_csharp/bin/Debug/net9.0/learning_csharp.runtimeconfig.json
+/home/duress/projects/learning_csharp/bin/Debug/net9.0/learning_csharp.dll
+/home/duress/projects/learning_csharp/bin/Debug/net9.0/learning_csharp.pdb
+/home/duress/projects/learning_csharp/obj/Debug/net9.0/learning_csharp.GeneratedMSBuildEditorConfig.editorconfig
+/home/duress/projects/learning_csharp/obj/Debug/net9.0/learning_csharp.AssemblyInfoInputs.cache
+/home/duress/projects/learning_csharp/obj/Debug/net9.0/learning_csharp.AssemblyInfo.cs
+/home/duress/projects/learning_csharp/obj/Debug/net9.0/learning_csharp.csproj.CoreCompileInputs.cache
+/home/duress/projects/learning_csharp/obj/Debug/net9.0/learning_csharp.sourcelink.json
+/home/duress/projects/learning_csharp/obj/Debug/net9.0/learning_csharp.dll
+/home/duress/projects/learning_csharp/obj/Debug/net9.0/refint/learning_csharp.dll
+/home/duress/projects/learning_csharp/obj/Debug/net9.0/learning_csharp.pdb
+/home/duress/projects/learning_csharp/obj/Debug/net9.0/learning_csharp.genruntimeconfig.cache
+/home/duress/projects/learning_csharp/obj/Debug/net9.0/ref/learning_csharp.dll
